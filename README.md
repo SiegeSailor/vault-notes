@@ -1,6 +1,10 @@
 # Vault Notes
 
-Jin Yu Zhang's study notes, blog, practice projects from HexSchool and ProgressBar, and interview projects, merged with their full Git history from the repositories below, which are now private and archived:
+My study notes, blog, practice projects from HexSchool and ProgressBar, and interview projects, merged with their full Git history.
+
+## Overview
+
+Each folder is 1 original repository, which is now private and archived:
 
 | Folder | Original Repository |
 | --- | --- |
