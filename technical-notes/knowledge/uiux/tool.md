@@ -16,9 +16,9 @@ Designed for designers to coordinate with engineers. Hand off designs and style 
 
 Due to the limit of projects for one account, I applied many accounts for different projects.
 
-* kenjinyu \| talimusd11 \| kenzhang@rd.edallianz.com
-* seigesailor \| talimusd11 \| siegesailor@gmail.com
-* lookswalidy \| talimusd11 \| lookswalidy@yahoo.com.tw
+* kenjinyu \| REDACTED_GIT_PASSWORD \| kenzhang@rd.edallianz.com
+* seigesailor \| REDACTED_GIT_PASSWORD \| siegesailor@gmail.com
+* lookswalidy \| REDACTED_GIT_PASSWORD \| lookswalidy@yahoo.com.tw
 
 {% hint style="info" %}
 Check [Here](https://zeplin.io/) to visit their website.

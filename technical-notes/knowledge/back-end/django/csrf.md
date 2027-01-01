@@ -87,7 +87,7 @@ class Controller(View):
         if settings.DEBUG == True:
             validation_code = "test000"
         else:
-            validation_code = "eda82862223"
+            validation_code = "REDACTED_VALIDATION_CODE"
         if code == validation_code:
             return HttpResponse("pass")
         else:

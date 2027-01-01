@@ -202,6 +202,6 @@ git config --global credential.helper wincred
 Add your account and password to your `git clone` command.
 
 ```bash
-git clone http://root:Lianz6578=1235eda@35.197.146.136/Ed/EdToolBox2.git
+git clone http://root:REDACTED_GIT_PASSWORD@35.197.146.136/Ed/EdToolBox2.git
 ```
 

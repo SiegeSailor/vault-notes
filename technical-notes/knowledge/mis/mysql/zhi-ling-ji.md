@@ -96,7 +96,7 @@ USE mysql;
 接著利用 `update` 修改密碼。
 
 ```sql
-UPDATE user SET authentication_string=password("talimusd11") WHERE User="root";
+UPDATE user SET authentication_string=password("REDACTED_GIT_PASSWORD") WHERE User="root";
 ```
 
 使用者權限更改後的載入。

@@ -65,7 +65,7 @@ There are **139** issues identified by SonarQube. Categories of these issues are
 #### SonarCube
 
 - Token and Display Name: `JavaVulnerableLab`
-- Project Token `Analyze "JavaVulnerableLab"`: `sqp_78decc1beeb63bb1d4db3de4162ce2127274dd6a`
+- Project Token `Analyze "JavaVulnerableLab"`: `REDACTED_SONARQUBE_TOKEN`
 
 The difference between vulnerability and hotspots can be found [here](https://docs.sonarqube.org/9.6/user-guide/security-hotspots/):
 
@@ -275,7 +275,7 @@ There are **0** issues identified by SonarQube. Categories of these issues are *
 #### SonarCube
 
 - Token and Display Name: `342A03`
-- Project Token `Analyze "342A03"`: `sqp_64784d7843110141d53d0d5a72d76466d7f12133`
+- Project Token `Analyze "342A03"`: `REDACTED_SONARQUBE_TOKEN`
 
 There are **17** bugs identified in **6** classes by SpotBugs with Maximal Analysis effort, 20 Minium rank, and Low Minimum confidence. Categories of these bugs are **Security**, **Bad Practice**, **Experimental**, **Internationalization**, **Dodgy Code**, **Correctness**, and **Performance**:
 

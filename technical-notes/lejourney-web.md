@@ -219,7 +219,7 @@ expect {
     "Username for 'http://35.197.146.136': " { send "kenzhang@rd.edallianz.com\r\n" }
     interact
     expect {
-        "Password for 'http://kenzhang@rd.edallianz.com@35.197.146.136': " { sned "talimusd11\r\n" }
+        "Password for 'http://kenzhang@rd.edallianz.com@35.197.146.136': " { sned "REDACTED_GIT_PASSWORD\r\n" }
         interact
         EOF
     }
@@ -340,7 +340,7 @@ expect {
     "Username for 'http://35.197.146.136': " { send "kenzhang@rd.edallianz.com\r\n" }
     interact
     expect {
-        "Password for 'http://kenzhang@rd.edallianz.com@35.197.146.136': " { sned "talimusd11\r\n" }
+        "Password for 'http://kenzhang@rd.edallianz.com@35.197.146.136': " { sned "REDACTED_GIT_PASSWORD\r\n" }
         interact
         EOF
     }
